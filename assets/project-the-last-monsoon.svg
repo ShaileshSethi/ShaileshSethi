@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 274" width="960" height="274" role="img" aria-labelledby="name description">
+  <title id="name">The Last Monsoon</title>
+  <desc id="description">A shrine glows in the Himalayan rain. In this first-person browser game you wield water to defend a village and climb the mountain.</desc>
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="272" rx="22"/></clipPath>
+    <linearGradient id="base"><stop stop-color="#030705"/><stop offset="1" stop-color="#092234"/></linearGradient>
+    <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#35d8ff" stroke-opacity=".075" fill="none"/></pattern>
+    <filter id="glow" x="-90%" y="-90%" width="280%" height="280%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="sky" cx="63%" cy="48%" r="62%"><stop stop-color="#8ccdeb"/><stop offset=".35" stop-color="#407597"/><stop offset=".7" stop-color="#172e50"/><stop offset="1" stop-color="#08161f"/></radialGradient>
+    <linearGradient id="fade"><stop stop-color="#061416" stop-opacity="0"/><stop offset=".32" stop-color="#061416"/><stop offset="1" stop-color="#061416" stop-opacity="0"/></linearGradient>
+    <linearGradient id="haze" x2="0" y2="1"><stop stop-color="#78daff" stop-opacity="0"/><stop offset="1" stop-color="#78daff" stop-opacity=".45"/></linearGradient>
+    <radialGradient id="amber"><stop stop-color="#ffcf61"/><stop offset="1" stop-color="#ff821a" stop-opacity="0"/></radialGradient>
+    <pattern id="rain" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M73 21v10 M80 29v10 M35 61v10 M83 68v10 M67 23v10 M83 78v10 M64 41v10 M87 67v10 M61 56v10 M36 86v10 M81 9v10 M38 52v10 M39 66v10 M63 6v10 M95 77v10 M94 86v10" stroke="#c1f4ff" stroke-width="1.1"/></pattern>
+    <path id="fir" d="M0-55l-6 20 4-2-8 15 6-2-10 17 12-4-1 12h6l-1-12 12 4-10-17 6 2-8-15 4 2Z"/>
+    <style>
+      text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+      .sans{font-family:Inter,'Segoe UI',Arial,sans-serif}
+      .live{animation:blink 2.6s ease-in-out infinite}
+      @keyframes blink{50%{opacity:.38}}
+      .rain{animation:fall 1.3s linear infinite}
+      @keyframes fall{to{transform:translate(0,100px)}}
+      .mist{animation:drift 8s ease-in-out infinite alternate}
+      @keyframes drift{to{transform:translateX(30px);opacity:.55}}
+      .light{animation:lantern 3.6s ease-in-out infinite}
+      @keyframes lantern{50%{opacity:.6}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="274" fill="url(#base)"/>
+    <rect width="960" height="274" fill="url(#mesh)"/>
+    <rect x="449" width="511" height="274" fill="url(#sky)"/>
+    <g fill="none" stroke="#b6f6ff">
+      <circle cx="756" cy="117" r="98" opacity=".35"/>
+      <circle cx="756" cy="117" r="109" opacity=".45" stroke-dasharray="1 8" stroke-width="3"/>
+    </g>
+    <circle cx="756" cy="117" r="72" fill="#aff2ff" opacity=".21" filter="url(#glow)"/>
+    <circle cx="756" cy="117" r="66" fill="#bcf2ff"/>
+    <path class="mist" d="M565 95l74-11 54 3 25-2 77 10-113 3zM765 65l82-15 90 23-79-4z" fill="#588dae" opacity=".57"/>
+    <path fill="#366285" d="M448 171L582 54l19 26 12-9 46 47 39-22 58 53 46-39 12 3 40-41 16 14 45-52 69 91V280H448Z"/>
+    <path fill="#172e50" d="M460 177L580 32l32 47 8-2 50 69 45 30 117-66 58-84 17 34 9-3 52 59v159H460Z"/>
+    <path fill="#79bfdf" d="M524 100l56-68 32 47 8-2 29 40-30-25 1 8-27-33 3 18-20-31-12 31-1-14zM832 110l58-84 17 34 9-3 32 37-38-22 4 16-25-40-9 33-2-14-22 30 2-9z"/>
+    <path fill="#295071" d="M583 47l-4 43 33 41-18-41 51 51 41 17-60-60 7 24zM890 47l3 54-48 62 15-37-52 39z"/>
+    <path fill="#102742" d="M450 129l68-62 32 39 48 13 96 61 158-30 76-50 32-10v184H450Z"/>
+    <rect x="460" y="106" width="500" height="112" fill="url(#haze)"/>
+    <path fill="#84cbe3" opacity=".26" class="mist" d="M470 169l98-10 75 6 38-3 142 11-204 3zM766 145l93-13 120-2-12 16z"/>
+    <g fill="#0a2031"><use href="#fir" transform="translate(490 146) scale(0.7)"/><use href="#fir" transform="translate(501 149) scale(1.06)"/><use href="#fir" transform="translate(511 151) scale(0.5)"/><use href="#fir" transform="translate(522 151) scale(0.75)"/><use href="#fir" transform="translate(532 159) scale(0.62)"/><use href="#fir" transform="translate(543 160) scale(0.81)"/><use href="#fir" transform="translate(553 164) scale(0.76)"/><use href="#fir" transform="translate(564 170) scale(1.0)"/><use href="#fir" transform="translate(574 175) scale(0.75)"/><use href="#fir" transform="translate(585 175) scale(0.8)"/><use href="#fir" transform="translate(596 182) scale(1.06)"/><use href="#fir" transform="translate(606 188) scale(0.84)"/><use href="#fir" transform="translate(617 188) scale(0.49)"/><use href="#fir" transform="translate(627 190) scale(0.81)"/><use href="#fir" transform="translate(638 195) scale(0.43)"/><use href="#fir" transform="translate(648 199) scale(0.46)"/><use href="#fir" transform="translate(659 202) scale(0.75)"/><use href="#fir" transform="translate(669 205) scale(0.42)"/><use href="#fir" transform="translate(834 216) scale(0.7)"/><use href="#fir" transform="translate(843 209) scale(0.6)"/><use href="#fir" transform="translate(852 201) scale(0.84)"/><use href="#fir" transform="translate(860 199) scale(0.95)"/><use href="#fir" transform="translate(869 191) scale(1.1)"/><use href="#fir" transform="translate(878 187) scale(0.74)"/><use href="#fir" transform="translate(887 181) scale(0.43)"/><use href="#fir" transform="translate(896 168) scale(0.96)"/><use href="#fir" transform="translate(904 167) scale(0.83)"/><use href="#fir" transform="translate(913 160) scale(0.49)"/><use href="#fir" transform="translate(922 152) scale(0.36)"/><use href="#fir" transform="translate(931 150) scale(0.75)"/><use href="#fir" transform="translate(940 139) scale(0.98)"/><use href="#fir" transform="translate(949 138) scale(0.39)"/><use href="#fir" transform="translate(957 126) scale(0.71)"/><use href="#fir" transform="translate(966 126) scale(0.7)"/></g>
+    <path d="M480 132l127 42 83 32 63-20 79 24 147-92v160H480Z" fill="#071c28"/>
+    <g fill="#04131f"><use href="#fir" transform="translate(496 170) scale(0.99)"/><use href="#fir" transform="translate(508 176) scale(0.68)"/><use href="#fir" transform="translate(520 183) scale(0.96)"/><use href="#fir" transform="translate(531 188) scale(0.37)"/><use href="#fir" transform="translate(543 194) scale(0.75)"/><use href="#fir" transform="translate(555 199) scale(0.56)"/><use href="#fir" transform="translate(567 201) scale(0.58)"/><use href="#fir" transform="translate(578 210) scale(0.71)"/><use href="#fir" transform="translate(590 213) scale(0.8)"/><use href="#fir" transform="translate(602 223) scale(0.9)"/><use href="#fir" transform="translate(614 228) scale(0.82)"/><use href="#fir" transform="translate(625 229) scale(0.36)"/><use href="#fir" transform="translate(637 238) scale(0.96)"/><use href="#fir" transform="translate(862 227) scale(0.69)"/><use href="#fir" transform="translate(875 217) scale(1.08)"/><use href="#fir" transform="translate(887 207) scale(0.6)"/><use href="#fir" transform="translate(900 199) scale(0.6)"/><use href="#fir" transform="translate(913 187) scale(0.43)"/><use href="#fir" transform="translate(925 177) scale(1.08)"/><use href="#fir" transform="translate(938 173) scale(1.02)"/><use href="#fir" transform="translate(951 162) scale(0.35)"/><use href="#fir" transform="translate(963 149) scale(0.87)"/></g>
+    <g transform="translate(756 174)" fill="#071622">
+      <path d="M-85 39l31-17 11-2 3-7h9V0h62v13h10l6 9 22 9 52 40h-245Z"/>
+      <path d="M-26 0v-31h7v-20h8v-14h22v14h8v20h7V0Z"/>
+      <g stroke="#071622" stroke-width="3" stroke-linejoin="round">
+        <path d="M0-92v14q-6 10-22 13h44Q5-68 0-78zM0-60q-8 10-31 15h62Q8-50 0-60zM0-43q-12 11-42 16h84Q12-32 0-43z"/>
+        <circle cy="-83" r="2"/>
+      </g>
+      <path d="M0-89q9-6 22 0l-18 1-4 4Z" fill="#dc641d"/>
+      <path d="M-31-44h62M-42-26h84M-23-64h46" stroke="#b3733f" stroke-width="1.5"/>
+      <g fill="#ffb03e" filter="url(#glow)"><rect x="-6" y="-60" width="12" height="4"/><path d="M-14-41h5v7h-5zm23 0h5v7H9zM-21-22h4v22h-4zm38 0h4v22h-4z"/></g>
+      <circle class="light" cy="-6" r="39" fill="url(#amber)" opacity=".85"/>
+      <path fill="#fff4ab" d="M-7 0v-16q7-12 14 0V0z"/>
+      <path stroke="#f8b15d" stroke-width="2" d="M-10 2h20m-22 4h24m-26 5h28m-31 6h34m-37 7h40m-44 8h48m-53 10h58m-64 12h70"/>
+    </g>
+    <path d="M445 180l71-7 78 56 50-6 94 51H440ZM755 274l100-39 15-19 58-14 41-29v101Z" fill="#03111a"/>
+    <path d="M542 223Q652 307 749 228T922 202Q884 170 875 177" fill="none" stroke="#35d8ff" opacity=".5" stroke-width="3" filter="url(#glow)"/>
+    <path d="M572 248Q654 298 757 224T922 202Q892 169 866 178M601 240Q671 281 749 223T906 190" fill="none" stroke="#94eeff" opacity=".85" stroke-width="1.5"/>
+    <g transform="skewX(-16.7)"><rect class="rain" x="445" y="-100" width="670" height="400" fill="url(#rain)" opacity=".34"/></g>
+    <rect x="354" width="285" height="274" fill="url(#fade)"/>
+    <g fill="#35d8ff">
+      <circle class="live" cx="43" cy="42" r="5" filter="url(#glow)"/>
+      <text x="61" y="48" font-size="17" letter-spacing="1.45" font-weight="bold">02 / FIRST-PERSON FANTASY</text>
+    </g>
+    <text class="sans" x="36" y="116" font-size="51" fill="#effff4" font-weight="800" letter-spacing="-1.8">The Last Monsoon</text>
+    <text class="sans" x="39" y="161" font-size="23" fill="#c5dbd8">Turn the rain into a weapon.</text>
+    <path d="M39 190H460" stroke="#35d8ff" stroke-opacity=".28"/>
+    <text x="39" y="232" font-size="18" fill="#ceddd6">JavaScript / Three.js</text>
+    <g fill="#35d8ff" font-weight="bold" font-size="18">
+      <text x="415" text-anchor="end" y="232">PLAY GAME</text>
+      <path d="M437 232l13-13m-12 0h12v12" stroke="#35d8ff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="957" height="271" rx="21" stroke="#35d8ff" stroke-width="3" stroke-opacity=".55" fill="none"/>
+</svg>

@@ -1,96 +1,54 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Shailesh Sethi, creative developer in Amritsar, India. I build browser games and tools for testing AI agents." />
 
-<img src="./assets/hero.svg" width="100%" alt="Animated terminal banner introducing Shailesh Sethi" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/shailesh-sethi/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/ShaileshSethi/PORTFOLIO-UP">Portfolio source</a> &nbsp; · &nbsp;
+  <a href="mailto:shaileshtunes@gmail.com">Email</a>
+</p>
 
-<a href="https://github.com/ShaileshSethi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=43FF78&center=true&vCenter=true&repeat=true&width=680&lines=Building+with+AI%2C+games%2C+and+motion.;Turning+ambitious+ideas+into+playable+experiences.;Currently+open+to+creative+collaborations." alt="Animated typing introduction" />
+I’m **Shailesh Sethi**, an Electronics &amp; Computer Engineering student at Guru Nanak Dev University in Amritsar. I build browser games and tools for testing AI agents. My two latest projects explore timing, from a race between support agents to a last-second parry in a storm.
+
+## Featured projects
+
+<a href="https://splitsecond-ruddy.vercel.app/#collision">
+  <img src="./assets/project-splitsecond.svg" width="100%" alt="Splitsecond. Open an interactive simulation of two support agents paying the same claim twice." />
 </a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-030705?style=for-the-badge&logo=vercel&logoColor=43FF78)](https://github.com/ShaileshSethi/PORTFOLIO-UP)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-030705?style=for-the-badge&logo=linkedin&logoColor=35D8FF)](https://www.linkedin.com/in/shailesh-sethi-3aab58378/)
-[![Email](https://img.shields.io/badge/Email-030705?style=for-the-badge&logo=gmail&logoColor=FFB000)](mailto:shaileshtunes@gmail.com)
+**[Try Splitsecond](https://splitsecond-ruddy.vercel.app/#collision)** · [Public source](https://github.com/ShaileshSethi/SplitSecond) · [Two-minute walkthrough](https://splitsecond-ruddy.vercel.app/#tutorial)
 
-</div>
+Move the email agent’s check earlier and watch a simulated ₹2,000 claim pay out ₹4,000. Switch on **Protection** to block the duplicate. In the [default local test suite](https://github.com/ShaileshSethi/SplitSecond/blob/main/STATUS.md), the original agent passed **3 of 14** checks. The revised agent passed **all 14** on the same cases.
 
-## About me
+<a href="https://the-last-monsoon.shaileshtunes.chatgpt.site/">
+  <img src="./assets/project-the-last-monsoon.svg" width="100%" alt="The Last Monsoon. Play a first-person fantasy game set on a haunted Himalayan mountain." />
+</a>
 
-I’m **Shailesh Sethi**, a creative developer from India and an **OpenAI Campus Lead**. I enjoy building digital experiences where engineering, motion, games, and AI meet.
+**[Play The Last Monsoon](https://the-last-monsoon.shaileshtunes.chatgpt.site/)** · Best on desktop with a keyboard and mouse
 
-- I focus on creative frontend development, AI-powered experiences, and game development.
-- I care about clear interfaces, meaningful motion, and playful interactions.
-- I like taking an idea from rough prototype to something people can actually use.
-- I’m open to collaborations, hackathons, and ambitious experiments.
+In this first-person game, you defend your village with a water whip and follow your father’s voice up a haunted Himalayan mountain. I used JavaScript and Three.js to bring the rain and combat into the browser. For a quick fight, choose **Summit Trials**.
 
-## What I work with
+## What I use
 
-<div align="center">
+- **Web and games** — JavaScript, HTML, CSS and Three.js. I’m practising React state and effects with a stopwatch and a tic-tac-toe game.
+- **Tools and coursework** — Node.js for Splitsecond’s local runner and C for data structures.
+- **How I build** — I use Codex to help write and revise code, then test how changes affect the demo or the feel of a fight.
 
-<img src="https://skillicons.dev/icons?i=nextjs,javascript,python,c,html,css,react,unreal,figma&theme=dark&perline=9" alt="Next.js, JavaScript, Python, C, HTML, CSS, React, Unreal Engine, and Figma" />
+## Campus and competitions
 
-<br /><br />
+In 2026, I was [selected as a Campus Lead](https://www.tribuneindia.com/news/amritsar/openai-picks-2-gndu-students-as-campus-leads/) for the **OpenAI Student Collective** at GNDU. Our team ran four workshops and five studio sessions where students built projects with AI tools.
 
-![AI](https://img.shields.io/badge/AI_EXPERIENCES-030705?style=flat-square&logo=openai&logoColor=43FF78)
-![Frontend](https://img.shields.io/badge/CREATIVE_FRONTEND-030705?style=flat-square&logo=nextdotjs&logoColor=35D8FF)
-![Games](https://img.shields.io/badge/GAME_DEVELOPMENT-030705?style=flat-square&logo=unrealengine&logoColor=B693FF)
-![Design](https://img.shields.io/badge/UI_%2F_UX-030705?style=flat-square&logo=figma&logoColor=FF59D6)
+In 2025, my team took **third place at Hack4Relief** with an SOS app for emergencies.
 
-</div>
+<details>
+<summary><strong>More projects</strong></summary>
 
-## Selected work
+- [SafeZones](https://safezones.vercel.app/) — a dashboard for emergency response.
+- [Teleport Killer](https://www.jabali.ai/game/574e925c-814c-4655-b0c2-18d4b8d1f1de/create-from-scratch/teleport-killer/) — a timed arena game where teleporting is part of combat.
+- [Vibe Code Quest](https://app-b0pl8qd02cjl.appmedo.com/) — an 8-bit adventure about writing prompts.
+- [MeowCare](https://github.com/ShaileshSethi/meowcare) — medication reminders and a dashboard for caregivers.
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://safezones.vercel.app/">
-        <img src="./assets/project-safezones.svg" width="100%" alt="SAFEZONES project card" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://www.jabali.ai/game/574e925c-814c-4655-b0c2-18d4b8d1f1de/create-from-scratch/teleport-killer/">
-        <img src="./assets/project-teleport.svg" width="100%" alt="Teleport Killer project card" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://app-b0pl8qd02cjl.appmedo.com/">
-        <img src="./assets/project-vibequest.svg" width="100%" alt="Vibe Code Quest project card" />
-      </a>
-    </td>
-    <td width="50%">
-      <img src="./assets/project-meowcare.svg" width="100%" alt="MeowCare project card" />
-    </td>
-  </tr>
-</table>
-
-<sub>Click a project card to explore the live experience.</sub>
-
-## Highlights
-
-| Year | Program or challenge | Result |
-|:---:|---|---:|
-| 2026 | OpenAI | **Campus Lead** |
-| 2026 | Google Gemini Student Ambassador | **Shortlisted** |
-| 2026 | Hack4Relief | **3rd Place** |
-| 2026 | Jabali Game Jam | **Top 10 Finalist** |
-| 2026 | Visionary Pixel × Andala AI | **Winner** |
+</details>
 
 ## GitHub activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ShaileshSethi&show_icons=true&hide_border=true&bg_color=030705&title_color=43FF78&text_color=DFFFE8&icon_color=FFB000&ring_color=43FF78" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ShaileshSethi&show_icons=true&hide_border=true&bg_color=F6FFF8&title_color=087F5B&text_color=172B20&icon_color=B36B00&ring_color=087F5B" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShaileshSethi&show_icons=true&hide_border=true&bg_color=030705&title_color=43FF78&text_color=DFFFE8&icon_color=FFB000&ring_color=43FF78" alt="Shailesh's GitHub statistics" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaileshSethi&layout=compact&hide_border=true&bg_color=030705&title_color=43FF78&text_color=DFFFE8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaileshSethi&layout=compact&hide_border=true&bg_color=F6FFF8&title_color=087F5B&text_color=172B20" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaileshSethi&layout=compact&hide_border=true&bg_color=030705&title_color=43FF78&text_color=DFFFE8" alt="Shailesh's most-used public repository languages" />
-</picture>
-
-<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShaileshSethi/ShaileshSethi/gh-pages/github-contribution-grid-snake-dark.svg" />
@@ -98,18 +56,8 @@ I’m **Shailesh Sethi**, a creative developer from India and an **OpenAI Campus
   <img width="100%" alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/ShaileshSethi/ShaileshSethi/gh-pages/github-contribution-grid-snake.svg" />
 </picture>
 
-</div>
+<p align="center">
+  I’m open to hackathons and creative collaborations. <a href="mailto:shaileshtunes@gmail.com"><strong>Get in touch</strong></a>
+</p>
 
----
-
-<div align="center">
-
-### Have an idea worth building?
-
-**[Send me a message](mailto:shaileshtunes@gmail.com?subject=Let%27s%20build%20something%20memorable)**
-
-<img src="./assets/signal.svg" width="100%" alt="Animated open transmission waveform" />
-
-<sub>Built with curiosity by Shailesh Sethi.</sub>
-
-</div>
+<img src="./assets/signal.svg" width="100%" alt="" />
