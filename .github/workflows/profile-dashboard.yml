@@ -1,0 +1,36 @@
+name: Refresh public project activity
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/dashboard.mjs
+      - .github/workflows/profile-dashboard.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Read selected public projects
+        run: node .github/scripts/dashboard.mjs
+      - name: Commit only changed activity
+        run: |
+          git add -- assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public project activity" -- assets/activity.svg
+          git push origin HEAD:main
