@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 92" role="img" aria-labelledby="title">
+<title id="title">JavaScript, Three.js, Node.js, HTML and CSS</title>
+<rect width="1000" height="92" rx="16" fill="#081413"/>
+<g fill="none" stroke="#33584d"><path d="M255 22v48m225-48v48m203-48v48m166-48v48"/></g>
+<g fill="#ecfff7" font-size="23" font-family="'JetBrains Mono',Consolas,'Liberation Mono',monospace">
+<text x="83" y="55">JavaScript</text><text x="347" y="55">Three.js</text><text x="566" y="55">Node.js</text><text x="771" y="55">HTML</text><text x="933" y="55">CSS</text>
+</g>
+<g fill="none" stroke-width="2.6" stroke="#65efb3" stroke-linejoin="round">
+<rect x="29" y="25" width="41" height="41" rx="4"/><path d="M45 42v12c0 6-8 6-8 1m23-11c-3-5-11-3-9 2 1 3 11 3 10 9-1 5-9 5-11 0"/>
+<path d="M284 25l49 14-36 33zM291 49l17-17 7 23zM301 40l11 4-8 8z"/>
+<path d="M522 23l20 11v23l-20 12-20-12V34zM514 54V41l8-4 8 4v13"/>
+<path d="M711 25h40l-4 36-16 6-16-6zM741 35h-20l1 9h17l-1 10-7 2-7-2"/>
+<path d="M875 25h40l-4 36-16 6-16-6zM885 35h20l-2 19-8 2-7-2m-1-10h17"/>
+</g></svg>

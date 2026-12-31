@@ -4,7 +4,7 @@
   <defs>
     <clipPath id="frame"><rect x="1" y="1" width="958" height="272" rx="22"/></clipPath>
     <linearGradient id="base"><stop stop-color="#030705"/><stop offset="1" stop-color="#08241a"/></linearGradient>
-    <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#43ff78" stroke-opacity=".075" fill="none"/></pattern>
+    <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#56edb0" stroke-opacity=".075" fill="none"/></pattern>
     <filter id="glow" x="-90%" y="-90%" width="280%" height="280%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <radialGradient id="wash"><stop stop-color="#16b86e" stop-opacity=".26"/><stop offset="1" stop-color="#16b86e" stop-opacity="0"/></radialGradient>
     <linearGradient id="shield" x2="0" y2="1"><stop stop-color="#174935"/><stop offset="1" stop-color="#071b16"/></linearGradient>
@@ -24,23 +24,23 @@
     <rect width="960" height="274" fill="url(#base)"/>
     <rect width="960" height="274" fill="url(#mesh)"/>
     <circle cx="713" cy="137" r="184" fill="url(#wash)"/>
-    <g fill="none" stroke="#43ff78">
+    <g fill="none" stroke="#56edb0">
       <circle cx="713" cy="137" r="108" stroke-opacity=".2" stroke-dasharray="1 8" stroke-width="5" class="ring"/>
       <circle cx="713" cy="137" r="94" stroke-opacity=".23"/>
       <circle cx="713" cy="137" r="74" stroke-opacity=".21" stroke-dasharray="3 5"/>
     </g>
     <g fill="none" stroke-linecap="round" stroke-width="2.5">
-      <path stroke="#35d8ff" opacity=".44" d="M561 76H617L668 127"/>
+      <path stroke="#48dace" opacity=".44" d="M561 76H617L668 127"/>
       <path stroke="#ffb000" opacity=".5" d="M561 198H617L647 168"/>
-      <path stroke="#43ff78" opacity=".5" d="M755 137H836"/>
+      <path stroke="#56edb0" opacity=".5" d="M755 137H836"/>
       <g class="packet" filter="url(#glow)">
-        <path stroke="#35d8ff" d="M561 76H617L668 127"/>
+        <path stroke="#48dace" d="M561 76H617L668 127"/>
         <path stroke="#ffb000" d="M561 198H617L647 168"/>
-        <path stroke="#43ff78" d="M755 137H836"/>
+        <path stroke="#56edb0" d="M755 137H836"/>
       </g>
     </g>
     <g stroke-width="2.5" stroke-linejoin="round" fill="#061510">
-      <g stroke="#35d8ff">
+      <g stroke="#48dace">
         <rect x="509" y="50" width="52" height="52" rx="14"/>
         <path d="M524 65h22q3 0 3 3v13q0 3-3 3h-12l-8 6v-6h-2q-3 0-3-3v-13q0-3 3-3z"/>
         <path d="M527 72h16m-16 5h10"/>
@@ -56,26 +56,26 @@
       <text x="535" y="124" fill="#93eaff">CHAT</text>
       <text x="535" y="247" fill="#ffcd72">EMAIL</text>
     </g>
-    <path d="M713 80Q732 94 759 99V131Q758 170 713 195Q668 170 667 131V99Q694 94 713 80Z" fill="url(#shield)" stroke="#43ff78" stroke-width="3" filter="url(#glow)"/>
-    <path d="M713 91Q728 101 750 106V131Q749 162 713 184Q677 162 676 131V106Q698 101 713 91Z" stroke="#43ff78" stroke-opacity=".45" fill="none"/>
+    <path d="M713 80Q732 94 759 99V131Q758 170 713 195Q668 170 667 131V99Q694 94 713 80Z" fill="url(#shield)" stroke="#56edb0" stroke-width="3" filter="url(#glow)"/>
+    <path d="M713 91Q728 101 750 106V131Q749 162 713 184Q677 162 676 131V106Q698 101 713 91Z" stroke="#56edb0" stroke-opacity=".45" fill="none"/>
     <path d="M692 134l15 15 28-30" fill="none" stroke="#9affb8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
     <g text-anchor="middle" fill="#bcffd0">
-      <rect x="835" y="105" width="94" height="64" fill="#0b3022" stroke="#43ff78" stroke-width="2" rx="12"/>
+      <rect x="835" y="105" width="94" height="64" fill="#0b3022" stroke="#56edb0" stroke-width="2" rx="12"/>
       <text x="882" y="132" font-size="22" font-weight="bold">1</text>
       <text x="882" y="153" font-size="15" letter-spacing="1">PAYOUT</text>
     </g>
-    <g fill="#43ff78">
+    <g fill="#56edb0">
       <circle class="live" cx="43" cy="42" r="5" filter="url(#glow)"/>
-      <text x="61" y="48" font-size="17" letter-spacing="1.45" font-weight="bold">01 / AGENT TESTING</text>
+      <text x="61" y="48" font-size="17" letter-spacing="1.45" font-weight="bold">02 / AGENT TESTING</text>
     </g>
     <text class="sans" x="36" y="116" font-size="51" fill="#effff4" font-weight="800" letter-spacing="-1.8">Splitsecond</text>
     <text class="sans" x="39" y="161" font-size="23" fill="#c5dbd8">Can two agents pay one claim twice?</text>
-    <path d="M39 190H460" stroke="#43ff78" stroke-opacity=".28"/>
+    <path d="M39 190H460" stroke="#56edb0" stroke-opacity=".28"/>
     <text x="39" y="232" font-size="18" fill="#ceddd6">JavaScript / Node.js</text>
-    <g fill="#43ff78" font-weight="bold" font-size="18">
+    <g fill="#56edb0" font-weight="bold" font-size="18">
       <text x="415" text-anchor="end" y="232">TRY DEMO</text>
-      <path d="M437 232l13-13m-12 0h12v12" stroke="#43ff78" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M437 232l13-13m-12 0h12v12" stroke="#56edb0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
     </g>
   </g>
-  <rect x="1.5" y="1.5" width="957" height="271" rx="21" stroke="#43ff78" stroke-width="3" stroke-opacity=".55" fill="none"/>
+  <rect x="1.5" y="1.5" width="957" height="271" rx="21" stroke="#56edb0" stroke-width="3" stroke-opacity=".55" fill="none"/>
 </svg>

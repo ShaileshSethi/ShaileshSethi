@@ -4,7 +4,7 @@
   <defs>
     <clipPath id="frame"><rect x="1" y="1" width="958" height="272" rx="22"/></clipPath>
     <linearGradient id="base"><stop stop-color="#030705"/><stop offset="1" stop-color="#092234"/></linearGradient>
-    <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#35d8ff" stroke-opacity=".075" fill="none"/></pattern>
+    <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#48dace" stroke-opacity=".075" fill="none"/></pattern>
     <filter id="glow" x="-90%" y="-90%" width="280%" height="280%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <radialGradient id="sky" cx="63%" cy="48%" r="62%"><stop stop-color="#8ccdeb"/><stop offset=".35" stop-color="#407597"/><stop offset=".7" stop-color="#172e50"/><stop offset="1" stop-color="#08161f"/></radialGradient>
     <linearGradient id="fade"><stop stop-color="#061416" stop-opacity="0"/><stop offset=".32" stop-color="#061416"/><stop offset="1" stop-color="#061416" stop-opacity="0"/></linearGradient>
@@ -62,22 +62,22 @@
       <path stroke="#f8b15d" stroke-width="2" d="M-10 2h20m-22 4h24m-26 5h28m-31 6h34m-37 7h40m-44 8h48m-53 10h58m-64 12h70"/>
     </g>
     <path d="M445 180l71-7 78 56 50-6 94 51H440ZM755 274l100-39 15-19 58-14 41-29v101Z" fill="#03111a"/>
-    <path d="M542 223Q652 307 749 228T922 202Q884 170 875 177" fill="none" stroke="#35d8ff" opacity=".5" stroke-width="3" filter="url(#glow)"/>
+    <path d="M542 223Q652 307 749 228T922 202Q884 170 875 177" fill="none" stroke="#48dace" opacity=".5" stroke-width="3" filter="url(#glow)"/>
     <path d="M572 248Q654 298 757 224T922 202Q892 169 866 178M601 240Q671 281 749 223T906 190" fill="none" stroke="#94eeff" opacity=".85" stroke-width="1.5"/>
     <g transform="skewX(-16.7)"><rect class="rain" x="445" y="-100" width="670" height="400" fill="url(#rain)" opacity=".34"/></g>
     <rect x="354" width="285" height="274" fill="url(#fade)"/>
-    <g fill="#35d8ff">
+    <g fill="#48dace">
       <circle class="live" cx="43" cy="42" r="5" filter="url(#glow)"/>
-      <text x="61" y="48" font-size="17" letter-spacing="1.45" font-weight="bold">02 / FIRST-PERSON FANTASY</text>
+      <text x="61" y="48" font-size="17" letter-spacing="1.45" font-weight="bold">01 / FIRST-PERSON FANTASY</text>
     </g>
     <text class="sans" x="36" y="116" font-size="51" fill="#effff4" font-weight="800" letter-spacing="-1.8">The Last Monsoon</text>
     <text class="sans" x="39" y="161" font-size="23" fill="#c5dbd8">Turn the rain into a weapon.</text>
-    <path d="M39 190H460" stroke="#35d8ff" stroke-opacity=".28"/>
+    <path d="M39 190H460" stroke="#48dace" stroke-opacity=".28"/>
     <text x="39" y="232" font-size="18" fill="#ceddd6">JavaScript / Three.js</text>
-    <g fill="#35d8ff" font-weight="bold" font-size="18">
+    <g fill="#48dace" font-weight="bold" font-size="18">
       <text x="415" text-anchor="end" y="232">PLAY GAME</text>
-      <path d="M437 232l13-13m-12 0h12v12" stroke="#35d8ff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M437 232l13-13m-12 0h12v12" stroke="#48dace" stroke-width="2.5" fill="none" stroke-linecap="round"/>
     </g>
   </g>
-  <rect x="1.5" y="1.5" width="957" height="271" rx="21" stroke="#35d8ff" stroke-width="3" stroke-opacity=".55" fill="none"/>
+  <rect x="1.5" y="1.5" width="957" height="271" rx="21" stroke="#48dace" stroke-width="3" stroke-opacity=".55" fill="none"/>
 </svg>

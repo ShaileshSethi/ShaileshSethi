@@ -1,54 +1,61 @@
-<img src="./assets/hero.svg" width="100%" alt="Shailesh Sethi, creative developer in Amritsar, India. I build browser games and tools for testing AI agents." />
+<img src="./assets/hero.svg" width="100%" alt="Shailesh Sethi — creative developer building browser games and tools for testing AI agents" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shailesh-sethi/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/ShaileshSethi/PORTFOLIO-UP">Portfolio source</a> &nbsp; · &nbsp;
-  <a href="mailto:shaileshtunes@gmail.com">Email</a>
+  <a href="https://the-last-monsoon.shaileshtunes.chatgpt.site/"><strong>Play The Last Monsoon</strong></a> &nbsp; · &nbsp;
+  <a href="https://splitsecond-ruddy.vercel.app/#collision"><strong>Try Splitsecond</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/shailesh-sethi/">LinkedIn</a>
 </p>
 
-I’m **Shailesh Sethi**, an Electronics &amp; Computer Engineering student at Guru Nanak Dev University in Amritsar. I build browser games and tools for testing AI agents. My two latest projects explore timing, from a race between support agents to a last-second parry in a storm.
-
-## Featured projects
-
-<a href="https://splitsecond-ruddy.vercel.app/#collision">
-  <img src="./assets/project-splitsecond.svg" width="100%" alt="Splitsecond. Open an interactive simulation of two support agents paying the same claim twice." />
-</a>
-
-**[Try Splitsecond](https://splitsecond-ruddy.vercel.app/#collision)** · [Public source](https://github.com/ShaileshSethi/SplitSecond) · [Two-minute walkthrough](https://splitsecond-ruddy.vercel.app/#tutorial)
-
-Move the email agent’s check earlier and watch a simulated ₹2,000 claim pay out ₹4,000. Switch on **Protection** to block the duplicate. In the [default local test suite](https://github.com/ShaileshSethi/SplitSecond/blob/main/STATUS.md), the original agent passed **3 of 14** checks. The revised agent passed **all 14** on the same cases.
+I’m **Shailesh**, an Electronics &amp; Computer Engineering student at **GNDU, Amritsar** and a Campus Lead for the **OpenAI Student Collective**. I like building things you can test in a browser, whether it’s the timing of a parry or a race between two support agents.
 
 <a href="https://the-last-monsoon.shaileshtunes.chatgpt.site/">
-  <img src="./assets/project-the-last-monsoon.svg" width="100%" alt="The Last Monsoon. Play a first-person fantasy game set on a haunted Himalayan mountain." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/monsoon.jpg" />
+    <img src="./assets/monsoon.webp" width="100%" alt="Play The Last Monsoon. First-person gameplay in a rain-soaked village and a fight against a mountain guardian." />
+  </picture>
 </a>
 
-**[Play The Last Monsoon](https://the-last-monsoon.shaileshtunes.chatgpt.site/)** · Best on desktop with a keyboard and mouse
+**[The Last Monsoon](https://the-last-monsoon.shaileshtunes.chatgpt.site/)** &nbsp; · &nbsp; [Game guide](./showcase/the-last-monsoon/README.md) &nbsp; · &nbsp; JavaScript, Three.js, WebGL
 
-In this first-person game, you defend your village with a water whip and follow your father’s voice up a haunted Himalayan mountain. I used JavaScript and Three.js to bring the rain and combat into the browser. For a quick fight, choose **Summit Trials**.
+Defend your village with a water whip, then follow your father’s voice up a haunted Himalayan mountain. For a quick fight, choose **Summit Trials** on desktop.
 
-## What I use
+<a href="https://splitsecond-ruddy.vercel.app/#collision">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/splitsecond.jpg" />
+    <img src="./assets/splitsecond.webp" width="100%" alt="Open Splitsecond. Chat and email issue two refunds for the same claim. The retest blocks the second payment." />
+  </picture>
+</a>
 
-- **Web and games** — JavaScript, HTML, CSS and Three.js. I’m practising React state and effects with a stopwatch and a tic-tac-toe game.
-- **Tools and coursework** — Node.js for Splitsecond’s local runner and C for data structures.
-- **How I build** — I use Codex to help write and revise code, then test how changes affect the demo or the feel of a fight.
+**[Splitsecond](https://splitsecond-ruddy.vercel.app/#collision)** &nbsp; · &nbsp; [Source](https://github.com/ShaileshSethi/SplitSecond) &nbsp; · &nbsp; [2-minute walkthrough](https://splitsecond-ruddy.vercel.app/#tutorial) &nbsp; · &nbsp; JavaScript, Node.js
+
+Move the email agent’s check earlier. Two agents pay **₹4,000** on one simulated **₹2,000** claim. Enable **Protection** and replay it. In the [default local suite](https://github.com/ShaileshSethi/SplitSecond/blob/main/STATUS.md), the original agent passed **3 of 14** checks and the revised agent passed **14 of 14**.
+
+## How I build
+
+<img src="./assets/stack.svg" width="100%" alt="JavaScript, Three.js, Node.js, HTML and CSS" />
+
+I use Codex to help write and revise code. I test changes by replaying the same claim or playing through the same fight. I’m learning **React** through small projects and practising data structures in **C**.
 
 ## Campus and competitions
 
-In 2026, I was [selected as a Campus Lead](https://www.tribuneindia.com/news/amritsar/openai-picks-2-gndu-students-as-campus-leads/) for the **OpenAI Student Collective** at GNDU. Our team ran four workshops and five studio sessions where students built projects with AI tools.
-
-In 2025, my team took **third place at Hack4Relief** with an SOS app for emergencies.
+- **OpenAI Student Collective · 2026** — [One of 100 Campus Leads selected across India](https://www.tribuneindia.com/news/amritsar/openai-picks-2-gndu-students-as-campus-leads/). At GNDU, our team ran **4 workshops and 5 studio sessions** to help students build with AI.
+- **Hack4Relief · 2025** — My team placed **third** with an SOS app for emergencies.
 
 <details>
 <summary><strong>More projects</strong></summary>
 
-- [SafeZones](https://safezones.vercel.app/) — a dashboard for emergency response.
-- [Teleport Killer](https://www.jabali.ai/game/574e925c-814c-4655-b0c2-18d4b8d1f1de/create-from-scratch/teleport-killer/) — a timed arena game where teleporting is part of combat.
-- [Vibe Code Quest](https://app-b0pl8qd02cjl.appmedo.com/) — an 8-bit adventure about writing prompts.
+- [Agent Ozone](https://github.com/ShaileshSethi/Agent-Ozone) — a virtual animation studio with a 19-film library.
 - [MeowCare](https://github.com/ShaileshSethi/meowcare) — medication reminders and a dashboard for caregivers.
+- [SafeZones GNDU](https://github.com/ShaileshSethi/sos) — local emergency contacts and a map of nearby services.
+- [Portfolio](https://github.com/ShaileshSethi/PORTFOLIO-UP) — my interactive portfolio built with React and TypeScript.
+- [Teleport Killer](https://www.jabali.ai/game/574e925c-814c-4655-b0c2-18d4b8d1f1de/create-from-scratch/teleport-killer/) — a timed arena game built around teleportation.
+- [Vibe Code Quest](https://app-b0pl8qd02cjl.appmedo.com/) — an 8-bit adventure about writing prompts.
 
 </details>
 
-## GitHub activity
+## Public activity
+
+<a href="https://github.com/ShaileshSethi?tab=repositories"><img src="./assets/activity.svg" width="100%" alt="Selected public repositories, primary languages and latest commits. Refreshed daily with GitHub Actions." /></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShaileshSethi/ShaileshSethi/gh-pages/github-contribution-grid-snake-dark.svg" />
@@ -56,8 +63,6 @@ In 2025, my team took **third place at Hack4Relief** with an SOS app for emergen
   <img width="100%" alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/ShaileshSethi/ShaileshSethi/gh-pages/github-contribution-grid-snake.svg" />
 </picture>
 
-<p align="center">
-  I’m open to hackathons and creative collaborations. <a href="mailto:shaileshtunes@gmail.com"><strong>Get in touch</strong></a>
-</p>
+<p align="center">Open to internships, hackathons and creative collaborations. <a href="https://www.linkedin.com/in/shailesh-sethi/"><strong>Get in touch</strong></a></p>
 
 <img src="./assets/signal.svg" width="100%" alt="" />
