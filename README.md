@@ -6,13 +6,12 @@
   <a href="https://www.linkedin.com/in/shailesh-sethi/">LinkedIn</a>
 </p>
 
-I’m **Shailesh**, an Electronics &amp; Computer Engineering student at **GNDU, Amritsar** and a Campus Lead for the **OpenAI Student Collective**. I like building things you can test in a browser, whether it’s the timing of a parry or a race between two support agents.
+I’m **Shailesh**, an Electronics &amp; Computer Engineering student at **GNDU, Amritsar** and a Campus Lead for the **OpenAI Student Collective**. I build browser games and tools for testing AI agents.
+
+## Featured projects
 
 <a href="https://the-last-monsoon.shaileshtunes.chatgpt.site/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/monsoon.jpg" />
-    <img src="./assets/monsoon.webp" width="100%" alt="Play The Last Monsoon. First-person gameplay in a rain-soaked village and a fight against a mountain guardian." />
-  </picture>
+  <img src="./assets/project-the-last-monsoon.svg" width="100%" alt="The Last Monsoon — play a first-person fantasy game in the Himalayas" />
 </a>
 
 **[The Last Monsoon](https://the-last-monsoon.shaileshtunes.chatgpt.site/)** &nbsp; · &nbsp; [Game guide](./showcase/the-last-monsoon/README.md) &nbsp; · &nbsp; JavaScript, Three.js, WebGL
@@ -20,13 +19,10 @@ I’m **Shailesh**, an Electronics &amp; Computer Engineering student at **GNDU,
 Defend your village with a water whip, then follow your father’s voice up a haunted Himalayan mountain. For a quick fight, choose **Summit Trials** on desktop.
 
 <a href="https://splitsecond-ruddy.vercel.app/#collision">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/splitsecond.jpg" />
-    <img src="./assets/splitsecond.webp" width="100%" alt="Open Splitsecond. Chat and email issue two refunds for the same claim. The retest blocks the second payment." />
-  </picture>
+  <img src="./assets/project-splitsecond.svg" width="100%" alt="Splitsecond — test a duplicate refund with two support agents" />
 </a>
 
-**[Splitsecond](https://splitsecond-ruddy.vercel.app/#collision)** &nbsp; · &nbsp; [Source](https://github.com/ShaileshSethi/SplitSecond) &nbsp; · &nbsp; [2-minute walkthrough](https://splitsecond-ruddy.vercel.app/#tutorial) &nbsp; · &nbsp; JavaScript, Node.js
+**[Splitsecond](https://splitsecond-ruddy.vercel.app/#collision)** &nbsp; · &nbsp; [Source](https://github.com/ShaileshSethi/SplitSecond) &nbsp; · &nbsp; JavaScript, Node.js
 
 Move the email agent’s check earlier. Two agents pay **₹4,000** on one simulated **₹2,000** claim. Enable **Protection** and replay it. In the [default local suite](https://github.com/ShaileshSethi/SplitSecond/blob/main/STATUS.md), the original agent passed **3 of 14** checks and the revised agent passed **14 of 14**.
 
