@@ -24,7 +24,7 @@ for (const name of projects) {
   if (!latest?.length) continue
   const releases = await get(path + '/releases/latest')
   rows.push({
-    name, language: safe(repo.language || '—') || '—',
+    name, language: safe(repo.language || '') || '—',
     commit: date(latest[0].commit.committer.date),
     release: releases?.published_at ? date(releases.published_at) : '—'
   })
@@ -38,7 +38,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 ${102 + r
 <title id="t">Selected public repositories by last commit. Primary language and latest release dates come from GitHub.</title>
 <rect width="100%" height="100%" rx="18" fill="#071312"/>
 <g font-family="'JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="22" fill="#e6fff5">
-<g fill="#61ebad" font-size="19" letter-spacing="1"><text x="32" y="47">$ REPOSITORY</text><text x="${languageX}" y="47">LANGUAGE</text><text x="${commitX}" y="47">LAST COMMIT</text>${hasReleases ? '<text x="787" y="47">LAST RELEASE</text>' : ''}</g>
+<g fill="#61ebad" font-size="19" letter-spacing="1"><text x="32" y="47">$ REPOSITORY</text><text x="${languageX}" y="47">LANGUAGE</text><text x="${commitX}" y="47">COMMIT (UTC)</text>${hasReleases ? '<text x="787" y="47">RELEASE (UTC)</text>' : ''}</g>
 <path d="M32 70H968" stroke="#28574d"/>
 ${rows.map((r,i)=>`<g transform="translate(0 ${110+i*48})"><text x="32">${r.name}</text><text x="${languageX}" fill="#82e7cc">${r.language}</text><text x="${commitX}">${r.commit}</text>${hasReleases ? `<text x="787" fill="#abc9c2">${r.release}</text>` : ''}</g>`).join('\n')}
 </g></svg>\n`
