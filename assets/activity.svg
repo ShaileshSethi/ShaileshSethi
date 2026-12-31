@@ -2,11 +2,11 @@
 <title id="t">Selected public repositories by last commit. Primary language and latest release dates come from GitHub.</title>
 <rect width="100%" height="100%" rx="18" fill="#071312"/>
 <g font-family="'JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="22" fill="#e6fff5">
-<g fill="#61ebad" font-size="19" letter-spacing="1"><text x="32" y="47">$ REPOSITORY</text><text x="311" y="47">LANGUAGE</text><text x="554" y="47">LAST COMMIT</text><text x="787" y="47">LAST RELEASE</text></g>
+<g fill="#61ebad" font-size="19" letter-spacing="1"><text x="32" y="47">$ REPOSITORY</text><text x="408" y="47">LANGUAGE</text><text x="770" y="47">LAST COMMIT</text></g>
 <path d="M32 70H968" stroke="#28574d"/>
-<g transform="translate(0 110)"><text x="32">SplitSecond</text><text x="311" fill="#82e7cc">HTML</text><text x="554">2026-12-20</text><text x="787" fill="#abc9c2">—</text></g>
-<g transform="translate(0 158)"><text x="32">Agent-Ozone</text><text x="311" fill="#82e7cc">Python</text><text x="554">2026-11-18</text><text x="787" fill="#abc9c2">—</text></g>
-<g transform="translate(0 206)"><text x="32">PORTFOLIO-UP</text><text x="311" fill="#82e7cc">TypeScript</text><text x="554">2026-09-08</text><text x="787" fill="#abc9c2">—</text></g>
-<g transform="translate(0 254)"><text x="32">meowcare</text><text x="311" fill="#82e7cc">TypeScript</text><text x="554">2026-04-05</text><text x="787" fill="#abc9c2">—</text></g>
-<g transform="translate(0 302)"><text x="32">sos</text><text x="311" fill="#82e7cc">JavaScript</text><text x="554">2026-01-20</text><text x="787" fill="#abc9c2">—</text></g>
+<g transform="translate(0 110)"><text x="32">SplitSecond</text><text x="408" fill="#82e7cc">HTML</text><text x="770">2026-12-20</text></g>
+<g transform="translate(0 158)"><text x="32">Agent-Ozone</text><text x="408" fill="#82e7cc">Python</text><text x="770">2026-11-18</text></g>
+<g transform="translate(0 206)"><text x="32">PORTFOLIO-UP</text><text x="408" fill="#82e7cc">TypeScript</text><text x="770">2026-09-08</text></g>
+<g transform="translate(0 254)"><text x="32">meowcare</text><text x="408" fill="#82e7cc">TypeScript</text><text x="770">2026-04-05</text></g>
+<g transform="translate(0 302)"><text x="32">sos</text><text x="408" fill="#82e7cc">JavaScript</text><text x="770">2026-01-20</text></g>
 </g></svg>
