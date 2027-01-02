@@ -30,7 +30,9 @@ Move the email agent’s check earlier. Two agents pay **₹4,000** on one simul
 
 <img src="./assets/stack.svg" width="100%" alt="JavaScript, Three.js, Node.js, HTML and CSS" />
 
-I use Codex to help write and revise code. I test changes by replaying the same claim or playing through the same fight. I’m learning **React** through small projects and practising data structures in **C**.
+I use Codex to help write and revise code. I test changes by replaying the same claim or playing through the same fight.
+
+**2027 learning focus:** strengthen my Python fundamentals, understand the React and JavaScript code behind my projects, and work toward applied AI engineering.
 
 ## Campus and competitions
 
